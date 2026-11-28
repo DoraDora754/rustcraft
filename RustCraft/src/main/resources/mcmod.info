@@ -1,0 +1,8 @@
+[{
+  "modid": "rustcraft",
+  "name": "RustCraft",
+  "description": "Rust-style survival: nodes, tools, guns, thirst HUD and a Rust-like inventory.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "authorList": ["You"]
+}]
